@@ -28,7 +28,7 @@ import { gltfLodLoader } from "@anhldh/gltf-lod-loader";
 import ModelViewerElementBase from "../model-viewer-base.js";
 import { CacheEvictionPolicy } from "../utilities/cache-eviction-policy.js";
 
-import { GLTFAnimationPointerExtension } from "./GLTFAnimationPointerExtension.js";
+import { GLTFAnimationPointerExtension } from "@anhldh/gltf-animation-pointer-extensions";
 import GLTFMaterialsVariantsExtension from "./gltf-instance/VariantMaterialLoaderPlugin.js";
 import { GLTFInstance, GLTFInstanceConstructor } from "./GLTFInstance.js";
 
